@@ -1,0 +1,219 @@
+body {
+    font-family: 'Times New Roman', Georgia, serif; 
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7; 
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px 0;
+}
+
+h1, h2, h3 {
+    font-family: inherit;
+    font-weight: normal;
+}
+
+.section-title {
+    font-size: 2.2em;
+    padding-left: 5%;
+    margin-bottom: 30px;
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 30px 5%;
+}
+
+
+.profile-section {
+    display: flex;
+    padding: 50px 5%;
+    align-items: center;
+    gap: 50px;
+}
+
+.profile-photo-container {
+    width: 250px;
+    height: 300px;
+    overflow: hidden;
+   
+    border: 1px solid #067c1f;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-info {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.name {
+    font-size: 3em;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 1.2em;
+    color: #c98900;
+    margin-top: 0;
+}
+
+
+.about-me-section {
+    display: flex;
+    padding: 50px 5%;
+    align-items: flex-start;
+    gap: 40px;
+   
+    background-color: #ad410bc7;
+    border-top: 1px solid #000000;
+}
+
+.section-title-alt {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-me-content {
+    flex: 3;
+}
+
+.about-me-image-container {
+    flex: 2;
+    padding: 10px;
+    background-color: rgb(73, 40, 44); 
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+}
+
+.laptop-image {
+    width: 120%;
+    height: auto;
+    display: block;
+}
+
+
+.education-section {
+    padding: 50px 0;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 10% 85%; 
+    gap: 5%;
+    padding: 0 5%;
+    margin-bottom: 10px;
+}
+
+.year {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.institution {
+    font-size: 1.2em;
+    margin: 0;
+}
+
+.period {
+    display: block;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.details p {
+    margin-top: 5px;
+    font-size: 0.95em;
+    color: #444;
+}
+
+
+.skills-language-section {
+    display: grid;
+    grid-template-columns: 25% 75%; 
+    background-color: #6a6a6a; 
+    color: white;
+    padding: 40px 0;
+}
+
+.section-title-sidebar {
+    font-size: 1.8em;
+    padding-left: 5%;
+    text-align: right;
+    align-self: flex-start;
+    padding-top: 20px;
+}
+
+.skills-language-content {
+    padding: 20px 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.skills-language-header {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    padding-bottom: 5px;
+}
+
+.skill-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    font-size: 1.1em;
+}
+
+.skill-desc {
+    font-size: 0.9em;
+    margin-top: 0;
+    color: #ddd;
+}
+
+.language-list {
+    list-style-type: decimal;
+    padding-left: 20px;
+    margin-top: 15px;
+    font-size: 1.1em;
+}
+
+.language-list li {
+    margin-bottom: 5px;
+}
+
+
+@media (max-width: 768px) {
+    .profile-section, .about-me-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .timeline-item {
+        grid-template-columns: 15% 80%;
+    }
+    .skills-language-section {
+        grid-template-columns: 100%;
+    }
+    .section-title-sidebar {
+        text-align: center;
+        padding-left: 0;
+        margin-bottom: 0;
+    }
+    .skills-language-content {
+        padding: 20px 10%;
+    }
+}
